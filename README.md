@@ -25,8 +25,18 @@ ease-stock was initially developed as a school project but quickly scaled into a
 *   **Secure Password Storage:** User Passwords are securely stored with the help of bcrypt hashing.
 *   **Stock Valuation:** Automatically calculates the total worth of each category, vendor and godown based on rate, unit weight and number of units
 ## Before you setup:
-* **Please ensure that MySQL has been installed on the system on which ease-stock will be used**
-* **Default Password:** easestock@1234
+* **1) Please ensure that MySQL has been installed on the system on which ease-stock will be used**
+* **2) The following files must be in the folder db-**
+*  **i) category_repo.py**
+*  **ii) vendor_repo.py**
+*  **iii) inventory_repo.py**
+*  **iv) godown_repo.py**
+*  **v) history_repo.py**
+*  **vi) date_repo.py**
+*  **In certain versions, the folder db is not present due to uploading issues.**
+*  **Users are advised to create the aforementioned  folder and move the above files into it before using the application in order to ensure smooth and reliable operations.**
+*  **(If you are using the .exe, then the folder need not be created)** 
+* **3) Default Password:** easestock@1234 (It is advised that the password be changed after logging in for the first time for greater security)
   
 ## Roadmap:
 *  Development of this software is actively ongoing. In order to optimize performance and improve the quality of the code:
@@ -35,4 +45,4 @@ ease-stock was initially developed as a school project but quickly scaled into a
 
 ## Acknowledgments
 *   **Mentorship & QA:** Special thanks to my father for introducing me to industry-standard practices, providing meticulous architectural supervision, and conducting rigorous Quality Assurance (QA) testing on the software.
-*   **Development Tools:** Microsoft Copilot and Google Gemini were utilized as productivity tools for syntax debugging and localized code optimization.
+*   **Development Tools:** Microsoft Copilot and Google Gemini were utilized as productivity tools strictly for minor syntax debugging and code suggestions.
