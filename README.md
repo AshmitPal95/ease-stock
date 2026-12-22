@@ -28,14 +28,21 @@ ease-stock was initially developed as a school project but quickly scaled into a
 ## Screenshots
 * **DB Password Box:**
 <img width="610" height="497" alt="image" src="https://github.com/user-attachments/assets/4e87cf37-a51f-407c-bc98-bb0e215e3342" />
+
 * **User Password Box:**
 <img width="605" height="498" alt="image" src="https://github.com/user-attachments/assets/1a1da9da-29ae-4c40-8da4-be6715f5e63b" />
+
+
 * **Main Menu:**
 <img width="606" height="496" alt="image" src="https://github.com/user-attachments/assets/6868d037-9855-4765-ae46-2ad1272a1e9b" />
+
+
 *  **Add/Withdraw Menu:**
- <img width="604" height="800" alt="image" src="https://github.com/user-attachments/assets/2ce181ce-3c22-44e3-85f9-1783c439376d" />
+<img width="604" height="800" alt="image" src="https://github.com/user-attachments/assets/2ce181ce-3c22-44e3-85f9-1783c439376d" />
+
 * **View Menu:**
 <img width="603" height="801" alt="image" src="https://github.com/user-attachments/assets/8658b3ce-0082-4abf-acc3-1f7fa0a0becd" />
+
 * **Change Password Box:**
 <img width="751" height="931" alt="image" src="https://github.com/user-attachments/assets/24bd3435-e8c5-4d05-911d-e49b038f7d0e" />
 
