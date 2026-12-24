@@ -46,7 +46,22 @@ ease-stock was initially developed as a school project but quickly scaled into a
 * **Change Password Box:**
 <img width="751" height="931" alt="image" src="https://github.com/user-attachments/assets/24bd3435-e8c5-4d05-911d-e49b038f7d0e" />
 
-  
+* **Add Entry Box:**
+<img width="832" height="649" alt="image" src="https://github.com/user-attachments/assets/eddc2802-5da1-4af3-8e31-4d7bba42611d" />
+
+* **Make Withdrawal Box:**
+<img width="1885" height="808" alt="image" src="https://github.com/user-attachments/assets/10be31f9-bf90-4224-84d7-d6135f960649" />
+
+* **Add Category Box:**
+<img width="607" height="503" alt="image" src="https://github.com/user-attachments/assets/a784f6bf-6cf3-4877-8935-7ec007b72e47" />
+
+* **Add Vendor Box:**
+<img width="759" height="580" alt="image" src="https://github.com/user-attachments/assets/dceb2124-e878-4d7c-b711-f7dbeed9c0be" />
+
+* **Add Godown Box:**
+<img width="607" height="501" alt="image" src="https://github.com/user-attachments/assets/79290b26-78bb-4bc5-ac51-7ee100d9b910" />
+
+
 ## Before you setup:
 * **1) Please ensure that MySQL has been installed on the system on which ease-stock will be used**
 * **2) The following files must be in the folder db-**
