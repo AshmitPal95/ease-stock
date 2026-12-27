@@ -61,6 +61,20 @@ ease-stock was initially developed as a school project but quickly scaled into a
 * **Add Godown Box:**
 <img width="607" height="501" alt="image" src="https://github.com/user-attachments/assets/79290b26-78bb-4bc5-ac51-7ee100d9b910" />
 
+* **View Inventory Box:**
+<img width="1661" height="809" alt="image" src="https://github.com/user-attachments/assets/892d846c-40f4-457b-9b19-94ad51c992f3" />
+
+* **View Categories Box:**
+<img width="687" height="724" alt="image" src="https://github.com/user-attachments/assets/6645a8e2-5e22-426f-8cc7-65b2ca668e7d" />
+
+* **View Vendors Box:**
+<img width="1210" height="803" alt="image" src="https://github.com/user-attachments/assets/0378ff36-8758-4279-a056-d1cd73ddbba8" />
+
+* **View Godown Box:**
+<img width="683" height="726" alt="image" src="https://github.com/user-attachments/assets/93f22835-2817-4fc6-972b-cbb165f4ddc7" />
+
+* **View History Box:**
+<img width="1884" height="885" alt="image" src="https://github.com/user-attachments/assets/fd099fe3-da3b-4e16-953b-e5d1b51fbd11" />
 
 ## Before you setup:
 * **1) Please ensure that MySQL has been installed on the system on which ease-stock will be used**
